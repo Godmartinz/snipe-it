@@ -227,13 +227,6 @@ trait HasCustomLabelContentProperties
         $this->hydrateNumericContent($content);
         $this->hydrateStringContent($content);
 
-        $this->logoPosition = $content['logo_position'] ?? 'inline';
-
-        \Log::debug('Logo position hydration', [
-            'raw' => $content['logo_position'] ?? 'MISSING',
-            'hydrated' => $this->logoPosition,
-        ]);
-
     }
 
     protected function hydrateNumericContent(array $content): void

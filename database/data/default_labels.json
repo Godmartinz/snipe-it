@@ -1,0 +1,642 @@
+[
+  {
+    "id": 1,
+    "name": "DefaultLabel",
+    "type": "sheet",
+    "config_snapshot": {
+      "unit": "mm",
+      "template": "DefaultLabel",
+      "type": "sheet",
+      "name": "DefaultLabel",
+      "page": {
+        "width": 215.9,
+        "height": 279.4,
+        "margin_top": 12.7,
+        "margin_right": 5.58165,
+        "margin_bottom": 12.7,
+        "margin_left": 5.58165
+      },
+      "grid": {
+        "columns": 3,
+        "rows": 9,
+        "column_spacing": 1.27,
+        "row_spacing": 1.778
+      },
+      "printable_area": {
+        "x1": 5.58165,
+        "y1": 12.7,
+        "x2": 210.31835,
+        "y2": 266.7,
+        "width": 204.7367,
+        "height": 254
+      },
+      "label": {
+        "width": 66.675,
+        "height": 25.4,
+        "border": 0,
+        "padding_top": 0,
+        "padding_right": 0,
+        "padding_bottom": 0,
+        "padding_left": 0
+      },
+      "content": {
+        "barcode_size": 3.81,
+        "barcode_margin": 0.3,
+        "barcode_2d_size": 18.304,
+        "barcode2D_h_align": "L",
+        "barcode2D_v_align": "T",
+        "tag_font": "freemono",
+        "tag_font_size": 3.175,
+        "tag_alignment": "L",
+        "tag_offset_x": 0,
+        "tag_offset_y": 0,
+        "title_font": "freesans",
+        "title_font_size": 3.175,
+        "title_margin": 1.016,
+        "title_offset_x": 0,
+        "title_position": "inline",
+        "field_label_font": "freesans",
+        "field_label_font_size": 3.175,
+        "field_label_margin": 1.016,
+        "field_value_font": "freemono",
+        "field_value_font_size": 3.175,
+        "field_value_margin": 1.016,
+        "logo_max_width": 18.05,
+        "logo_margin": 1.27,
+        "logo_h_align": "R",
+        "logo_v_align": "T",
+        "logo_position": "inline",
+        "text_area_width": null,
+        "text_area_height": null
+      },
+      "supports": {
+        "asset_tag": false,
+        "barcode_1d": true,
+        "barcode_2d": true,
+        "fields": 4,
+        "logo": true,
+        "title": true
+      }
+    }
+  },
+  {
+    "id": 2,
+    "name": "L4736_A",
+    "type": "sheet",
+    "config_snapshot": {
+      "unit": "mm",
+      "template": "Sheets\\Avery\\L4736_A",
+      "type": "sheet",
+      "name": "L4736_A",
+      "page": {
+        "width": 210,
+        "height": 297,
+        "margin_top": 18.697222222222,
+        "margin_right": 11.183055555556,
+        "margin_bottom": 18.697222222222,
+        "margin_left": 11.183055555556
+      },
+      "grid": {
+        "columns": 4,
+        "rows": 12,
+        "column_spacing": 4.9318333333333,
+        "row_spacing": 0
+      },
+      "printable_area": {
+        "x1": 11.183055555556,
+        "y1": 18.697222222222,
+        "x2": 198.816944444444,
+        "y2": 278.302777777778,
+        "width": 187.633888888888,
+        "height": 259.60555555555595
+      },
+      "label": {
+        "width": 43.123555555556,
+        "height": 23.459722222222,
+        "border": 0,
+        "padding_top": 0.06,
+        "padding_right": 0.06,
+        "padding_bottom": 0.06,
+        "padding_left": 0.06
+      },
+      "content": {
+        "barcode_size": 3,
+        "barcode_margin": 1.8,
+        "barcode_2d_size": 15,
+        "barcode2D_h_align": "L",
+        "barcode2D_v_align": "T",
+        "tag_font": "freemono",
+        "tag_font_size": 4.8,
+        "tag_alignment": "L",
+        "tag_offset_x": 0,
+        "tag_offset_y": 0,
+        "title_font": "freesans",
+        "title_font_size": 3,
+        "title_margin": 1.8,
+        "title_offset_x": 7,
+        "title_position": "top",
+        "field_label_font": "freesans",
+        "field_label_font_size": 1.8,
+        "field_label_margin": 1.5,
+        "field_value_font": "freemono",
+        "field_value_font_size": 2.8,
+        "field_value_margin": 0.2,
+        "logo_max_width": 12,
+        "logo_margin": 2,
+        "logo_h_align": "R",
+        "logo_v_align": "T",
+        "logo_position": "inline",
+        "text_area_width": null,
+        "text_area_height": null
+      },
+      "supports": {
+        "asset_tag": false,
+        "barcode_1d": false,
+        "barcode_2d": true,
+        "fields": 4,
+        "logo": false,
+        "title": true
+      }
+    }
+  },
+  {
+    "id": 3,
+    "name": "L6009_A",
+    "type": "sheet",
+    "config_snapshot": {
+      "unit": "mm",
+      "template": "Sheets\\Avery\\L6009_A",
+      "type": "sheet",
+      "name": "L6009_A",
+      "page": {
+        "width": 210,
+        "height": 297,
+        "margin_top": 13.197416666667,
+        "margin_right": 7.9974722222222,
+        "margin_bottom": 13.197416666667,
+        "margin_left": 7.9974722222222
+      },
+      "grid": {
+        "columns": 4,
+        "rows": 12,
+        "column_spacing": 4.9988611111111,
+        "row_spacing": 0.79727777777778
+      },
+      "printable_area": {
+        "x1": 7.9974722222222,
+        "y1": 13.197416666667,
+        "x2": 202.0025277777778,
+        "y2": 283.802583333333,
+        "width": 194.0050555555556,
+        "height": 270.60516666666604
+      },
+      "label": {
+        "width": 45.698833333333,
+        "height": 21.198416666667,
+        "border": 0,
+        "padding_top": 0.06,
+        "padding_right": 0.06,
+        "padding_bottom": 0.06,
+        "padding_left": 0.06
+      },
+      "content": {
+        "barcode_size": 3,
+        "barcode_margin": 1.8,
+        "barcode_2d_size": 16.278416666667,
+        "barcode2D_h_align": "L",
+        "barcode2D_v_align": "T",
+        "tag_font": "freemono",
+        "tag_font_size": 4.8,
+        "tag_alignment": "L",
+        "tag_offset_x": 0,
+        "tag_offset_y": 0,
+        "title_font": "freesans",
+        "title_font_size": 3,
+        "title_margin": 1.8,
+        "title_offset_x": 0,
+        "title_position": "inline",
+        "field_label_font": "freesans",
+        "field_label_font_size": 2.8,
+        "field_label_margin": 1.55,
+        "field_value_font": "freemono",
+        "field_value_font_size": 2.8,
+        "field_value_margin": 0.2,
+        "logo_max_width": 12,
+        "logo_margin": 2,
+        "logo_h_align": "R",
+        "logo_v_align": "T",
+        "logo_position": "inline",
+        "text_area_width": null,
+        "text_area_height": null
+      },
+      "supports": {
+        "asset_tag": false,
+        "barcode_1d": false,
+        "barcode_2d": true,
+        "fields": 4,
+        "logo": false,
+        "title": false
+      }
+    }
+  },
+  {
+    "id": 4,
+    "name": "L7162_A",
+    "type": "sheet",
+    "config_snapshot": {
+      "unit": "mm",
+      "template": "Sheets\\Avery\\L7162_A",
+      "type": "sheet",
+      "name": "L7162_A",
+      "page": {
+        "width": 210,
+        "height": 297,
+        "margin_top": 13.052777777778,
+        "margin_right": 4.6743055555556,
+        "margin_bottom": 13.052777777778,
+        "margin_left": 4.6743055555556
+      },
+      "grid": {
+        "columns": 2,
+        "rows": 8,
+        "column_spacing": 2.54,
+        "row_spacing": 0
+      },
+      "printable_area": {
+        "x1": 4.6743055555556,
+        "y1": 13.052777777778,
+        "x2": 205.3256944444444,
+        "y2": 283.947222222222,
+        "width": 200.6513888888888,
+        "height": 270.89444444444405
+      },
+      "label": {
+        "width": 99.06,
+        "height": 33.866666666667,
+        "border": 0,
+        "padding_top": 1,
+        "padding_right": 1,
+        "padding_bottom": 1,
+        "padding_left": 1
+      },
+      "content": {
+        "barcode_size": 3,
+        "barcode_margin": 1.6,
+        "barcode_2d_size": 26.266666666667,
+        "barcode2D_h_align": "L",
+        "barcode2D_v_align": "T",
+        "tag_font": "freemono",
+        "tag_font_size": 4.6,
+        "tag_alignment": "L",
+        "tag_offset_x": 4,
+        "tag_offset_y": 0,
+        "title_font": "freesans",
+        "title_font_size": 3.2,
+        "title_margin": 0.4,
+        "title_offset_x": 0,
+        "title_position": "inline",
+        "field_label_font": "freesans",
+        "field_label_font_size": 2.2,
+        "field_label_margin": -0.5,
+        "field_value_font": "freemono",
+        "field_value_font_size": 3.6,
+        "field_value_margin": 0.3,
+        "logo_max_width": 12,
+        "logo_margin": 2,
+        "logo_h_align": "R",
+        "logo_v_align": "T",
+        "logo_position": "inline",
+        "text_area_width": null,
+        "text_area_height": null
+      },
+      "supports": {
+        "asset_tag": true,
+        "barcode_1d": false,
+        "barcode_2d": true,
+        "fields": 4,
+        "logo": false,
+        "title": true
+      }
+    }
+  },
+  {
+    "id": 5,
+    "name": "L7162_B",
+    "type": "sheet",
+    "config_snapshot": {
+      "unit": "mm",
+      "template": "Sheets\\Avery\\L7162_B",
+      "type": "sheet",
+      "name": "L7162_B",
+      "page": {
+        "width": 210,
+        "height": 297,
+        "margin_top": 13.052777777778,
+        "margin_right": 4.6743055555556,
+        "margin_bottom": 13.052777777778,
+        "margin_left": 4.6743055555556
+      },
+      "grid": {
+        "columns": 2,
+        "rows": 8,
+        "column_spacing": 2.54,
+        "row_spacing": 0
+      },
+      "printable_area": {
+        "x1": 4.6743055555556,
+        "y1": 13.052777777778,
+        "x2": 205.3256944444444,
+        "y2": 283.947222222222,
+        "width": 200.6513888888888,
+        "height": 270.89444444444405
+      },
+      "label": {
+        "width": 99.06,
+        "height": 33.866666666667,
+        "border": 0,
+        "padding_top": 1,
+        "padding_right": 1,
+        "padding_bottom": 0,
+        "padding_left": 1
+      },
+      "content": {
+        "barcode_size": 4,
+        "barcode_margin": 1.4,
+        "barcode_2d_size": 10,
+        "barcode2D_h_align": "R",
+        "barcode2D_v_align": "T",
+        "tag_font": "freemono",
+        "tag_font_size": 3.2,
+        "tag_alignment": "R",
+        "tag_offset_x": 0,
+        "tag_offset_y": 0,
+        "title_font": "freesans",
+        "title_font_size": 3.2,
+        "title_margin": 0.2,
+        "title_offset_x": 0,
+        "title_position": "inline",
+        "field_label_font": "freesans",
+        "field_label_font_size": 2.2,
+        "field_label_margin": -0.5,
+        "field_value_font": "freemono",
+        "field_value_font_size": 2.5,
+        "field_value_margin": 0.3,
+        "logo_max_width": 25,
+        "logo_margin": 2,
+        "logo_h_align": "L",
+        "logo_v_align": "T",
+        "logo_position": "inline",
+        "text_area_width": null,
+        "text_area_height": null
+      },
+      "supports": {
+        "asset_tag": true,
+        "barcode_1d": true,
+        "barcode_2d": false,
+        "fields": 3,
+        "logo": true,
+        "title": true
+      }
+    }
+  },
+  {
+    "id": 6,
+    "name": "L7163_A",
+    "type": "sheet",
+    "config_snapshot": {
+      "unit": "mm",
+      "template": "Sheets\\Avery\\L7163_A",
+      "type": "sheet",
+      "name": "L7163_A",
+      "page": {
+        "width": 210,
+        "height": 297,
+        "margin_top": 15.187083333333,
+        "margin_right": 4.6743055555556,
+        "margin_bottom": 15.187083333333,
+        "margin_left": 4.6743055555556
+      },
+      "grid": {
+        "columns": 2,
+        "rows": 7,
+        "column_spacing": 2.54,
+        "row_spacing": 0
+      },
+      "printable_area": {
+        "x1": 4.6743055555556,
+        "y1": 15.187083333333,
+        "x2": 205.3256944444444,
+        "y2": 281.812916666667,
+        "width": 200.6513888888888,
+        "height": 266.62583333333396
+      },
+      "label": {
+        "width": 99.06,
+        "height": 38.1,
+        "border": 0,
+        "padding_top": 1,
+        "padding_right": 1,
+        "padding_bottom": 1,
+        "padding_left": 1
+      },
+      "content": {
+        "barcode_size": 3,
+        "barcode_margin": 1.8,
+        "barcode_2d_size": 31,
+        "barcode2D_h_align": "L",
+        "barcode2D_v_align": "T",
+        "tag_font": "freemono",
+        "tag_font_size": 4.8,
+        "tag_alignment": "L",
+        "tag_offset_x": 6,
+        "tag_offset_y": 0,
+        "title_font": "freesans",
+        "title_font_size": 5,
+        "title_margin": 0.75,
+        "title_offset_x": 0,
+        "title_position": "inline",
+        "field_label_font": "freesans",
+        "field_label_font_size": 3.35,
+        "field_label_margin": 1.7,
+        "field_value_font": "freemono",
+        "field_value_font_size": 4.8,
+        "field_value_margin": 0.2,
+        "logo_max_width": 12,
+        "logo_margin": 2,
+        "logo_h_align": "R",
+        "logo_v_align": "T",
+        "logo_position": "inline",
+        "text_area_width": null,
+        "text_area_height": null
+      },
+      "supports": {
+        "asset_tag": true,
+        "barcode_1d": false,
+        "barcode_2d": true,
+        "fields": 4,
+        "logo": false,
+        "title": true
+      }
+    }
+  },
+  {
+    "id": 7,
+    "name": "3490_A",
+    "type": "sheet",
+    "config_snapshot": {
+      "unit": "mm",
+      "template": "Sheets\\Avery\\_3490_A",
+      "type": "sheet",
+      "name": "3490_A",
+      "page": {
+        "width": 210.058,
+        "height": 296.926,
+        "margin_top": 3.5277777777778,
+        "margin_right": 1.7638888888889,
+        "margin_bottom": 3.5277777777778,
+        "margin_left": 1.7638888888889
+      },
+      "grid": {
+        "columns": 3,
+        "rows": 8,
+        "column_spacing": 0,
+        "row_spacing": 0
+      },
+      "printable_area": {
+        "x1": 1.7638888888889,
+        "y1": 3.5277777777778,
+        "x2": 208.29411111111108,
+        "y2": 293.3982222222222,
+        "width": 206.53022222222216,
+        "height": 289.8704444444444
+      },
+      "label": {
+        "width": 68.227222222222,
+        "height": 35.983333333333,
+        "border": 0,
+        "padding_top": 1.524,
+        "padding_right": 1.524,
+        "padding_bottom": 1.524,
+        "padding_left": 1.524
+      },
+      "content": {
+        "barcode_size": 3,
+        "barcode_margin": 1.905,
+        "barcode_2d_size": 28.363333333333,
+        "barcode2D_h_align": "L",
+        "barcode2D_v_align": "T",
+        "tag_font": "freemono",
+        "tag_font_size": 3.175,
+        "tag_alignment": "L",
+        "tag_offset_x": 0,
+        "tag_offset_y": 0,
+        "title_font": "freesans",
+        "title_font_size": 3.556,
+        "title_margin": 1.016,
+        "title_offset_x": 16.9999914,
+        "title_position": "top",
+        "field_label_font": "freesans",
+        "field_label_font_size": 2.286,
+        "field_label_margin": -0.381,
+        "field_value_font": "freemono",
+        "field_value_font_size": 2,
+        "field_value_margin": 0.3048,
+        "logo_max_width": 12,
+        "logo_margin": 2,
+        "logo_h_align": "R",
+        "logo_v_align": "T",
+        "logo_position": "inline",
+        "text_area_width": null,
+        "text_area_height": null
+      },
+      "supports": {
+        "asset_tag": false,
+        "barcode_1d": false,
+        "barcode_2d": true,
+        "fields": 3,
+        "logo": false,
+        "title": true
+      }
+    }
+  },
+  {
+    "id": 8,
+    "name": "5267_A",
+    "type": "sheet",
+    "config_snapshot": {
+      "unit": "mm",
+      "template": "Sheets\\Avery\\_5267_A",
+      "type": "sheet",
+      "name": "5267_A",
+      "page": {
+        "width": 215.9,
+        "height": 279.4,
+        "margin_top": 12.735277777778,
+        "margin_right": 7.62,
+        "margin_bottom": 12.735277777778,
+        "margin_left": 7.62
+      },
+      "grid": {
+        "columns": 4,
+        "rows": 20,
+        "column_spacing": 7.62,
+        "row_spacing": 0
+      },
+      "printable_area": {
+        "x1": 7.62,
+        "y1": 12.735277777778,
+        "x2": 208.28,
+        "y2": 266.664722222222,
+        "width": 200.66,
+        "height": 253.929444444444
+      },
+      "label": {
+        "width": 44.45,
+        "height": 12.7,
+        "border": 0,
+        "padding_top": 0.508,
+        "padding_right": 1.016,
+        "padding_bottom": 0,
+        "padding_left": 1.016
+      },
+      "content": {
+        "barcode_size": 4.445,
+        "barcode_margin": 0,
+        "barcode_2d_size": 8.636,
+        "barcode2D_h_align": "L",
+        "barcode2D_v_align": "T",
+        "tag_font": "freemono",
+        "tag_font_size": 3.175,
+        "tag_alignment": "L",
+        "tag_offset_x": 0,
+        "tag_offset_y": 0,
+        "title_font": "freesans",
+        "title_font_size": 3.556,
+        "title_margin": 1,
+        "title_offset_x": 0,
+        "title_position": "inline",
+        "field_label_font": "freesans",
+        "field_label_font_size": 0.0254,
+        "field_label_margin": 1.5,
+        "field_value_font": "freemono",
+        "field_value_font_size": 2.62,
+        "field_value_margin": 0.3048,
+        "logo_max_width": 12,
+        "logo_margin": 2,
+        "logo_h_align": "R",
+        "logo_v_align": "T",
+        "logo_position": "inline",
+        "text_area_width": null,
+        "text_area_height": null
+      },
+      "supports": {
+        "asset_tag": false,
+        "barcode_1d": true,
+        "barcode_2d": false,
+        "fields": 1,
+        "logo": false,
+        "title": false
+      }
+    }
+  }
+]

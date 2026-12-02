@@ -232,6 +232,7 @@ trait SeedsCustomLabelFromTemplate
 
             'logo_h_align' => 'logoHAlign',
             'logo_v_align' => 'logoVAlign',
+            'logo_position' => 'logoPosition',
             'logo_placement' => 'logoPlacement', // Tape only
 
             'text_render_mode' => 'textRenderMode', // Tape only
