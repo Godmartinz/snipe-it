@@ -133,6 +133,10 @@ class _5520_A extends _5520
         return $this->fieldValueFont;
     }
 
+    public function getTextRenderMode(): string
+    {
+        return 'vertical_stack';
+    }
     protected function getSupportsEditorConfig(): array
     {
         return [
@@ -162,6 +166,7 @@ class _5520_A extends _5520
             'field_value_font' => $this->getFieldValueFont(),
             'title_position' => 'top',
             'title_offset_x' => 0.590551,
+            'text_render_mode' => $this->getTextRenderMode(),
         ];
     }
     public function write($pdf, $record)

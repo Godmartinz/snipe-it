@@ -638,5 +638,165 @@
         "title": false
       }
     }
+  },
+  {
+    "id": 9,
+    "name": "5520_A",
+    "type": "sheet",
+    "config_snapshot": {
+      "unit": "mm",
+      "template": "Sheets\\Avery\\_5520_A",
+      "type": "sheet",
+      "name": "5520_A",
+      "page": {
+        "width": 215.9,
+        "height": 279.4,
+        "margin_top": 12.735277777778,
+        "margin_right": 4.7801388888889,
+        "margin_bottom": 12.735277777778,
+        "margin_left": 4.7801388888889
+      },
+      "grid": {
+        "columns": 3,
+        "rows": 10,
+        "column_spacing": 3.0515277777778,
+        "row_spacing": 0
+      },
+      "printable_area": {
+        "x1": 4.7801388888889,
+        "y1": 12.735277777778,
+        "x2": 211.1198611111111,
+        "y2": 266.664722222222,
+        "width": 206.3397222222222,
+        "height": 253.929444444444
+      },
+      "label": {
+        "width": 66.798472222222,
+        "height": 25.4,
+        "border": 0,
+        "padding_top": 1.524,
+        "padding_right": 1.524,
+        "padding_bottom": 1.524,
+        "padding_left": 1.524
+      },
+      "content": {
+        "barcode_size": 3,
+        "barcode_margin": 1.905,
+        "barcode_2d_size": 17.78,
+        "barcode2D_h_align": "L",
+        "barcode2D_v_align": "T",
+        "tag_font": "freemono",
+        "tag_font_size": 3.175,
+        "tag_alignment": "L",
+        "tag_offset_x": 0,
+        "tag_offset_y": 0,
+        "title_font": "freesans",
+        "title_font_size": 3.556,
+        "title_margin": 1.016,
+        "title_offset_x": 14.9999954,
+        "title_position": "top",
+        "field_label_font": "freesans",
+        "field_label_font_size": 2,
+        "field_label_margin": 0,
+        "field_value_font": "freemono",
+        "field_value_font_size": 1.7,
+        "field_value_margin": 0.3048,
+        "logo_max_width": 12,
+        "logo_margin": 2,
+        "logo_h_align": "R",
+        "logo_v_align": "T",
+        "logo_position": "inline",
+        "text_area_width": null,
+        "text_area_height": null
+      },
+      "supports": {
+        "asset_tag": false,
+        "barcode_1d": false,
+        "barcode_2d": true,
+        "fields": 3,
+        "logo": false,
+        "title": true
+      }
+    }
+  },
+  {
+    "id": 10,
+    "name": "5520_B",
+    "type": "sheet",
+    "config_snapshot": {
+      "unit": "mm",
+      "template": "Sheets\\Avery\\_5520_B",
+      "type": "sheet",
+      "name": "5520_B",
+      "page": {
+        "width": 215.9,
+        "height": 279.4,
+        "margin_top": 12.735277777778,
+        "margin_right": 4.7801388888889,
+        "margin_bottom": 12.735277777778,
+        "margin_left": 4.7801388888889
+      },
+      "grid": {
+        "columns": 3,
+        "rows": 10,
+        "column_spacing": 3.0515277777778,
+        "row_spacing": 0
+      },
+      "printable_area": {
+        "x1": 4.7801388888889,
+        "y1": 12.735277777778,
+        "x2": 211.1198611111111,
+        "y2": 266.664722222222,
+        "width": 206.3397222222222,
+        "height": 253.929444444444
+      },
+      "label": {
+        "width": 66.798472222222,
+        "height": 25.4,
+        "border": 0,
+        "padding_top": 1.524,
+        "padding_right": 1.524,
+        "padding_bottom": 1.524,
+        "padding_left": 1.524
+      },
+      "content": {
+        "barcode_size": 3.81,
+        "barcode_margin": 0.635,
+        "barcode_2d_size": 10,
+        "barcode2D_h_align": "L",
+        "barcode2D_v_align": "T",
+        "tag_font": "freemono",
+        "tag_font_size": 3.175,
+        "tag_alignment": "L",
+        "tag_offset_x": 0,
+        "tag_offset_y": 0,
+        "title_font": "freesans",
+        "title_font_size": 2.10000088,
+        "title_margin": 0.635,
+        "title_offset_x": 15.9999934,
+        "title_position": "inline",
+        "field_label_font": "freesans",
+        "field_label_font_size": 2.286,
+        "field_label_margin": -0.381,
+        "field_value_font": "freemono",
+        "field_value_font_size": 2.5,
+        "field_value_margin": 0.3048,
+        "logo_max_width": 12,
+        "logo_margin": 2,
+        "logo_h_align": "R",
+        "logo_v_align": "T",
+        "logo_position": "inline",
+        "text_area_width": null,
+        "text_area_height": null
+      },
+      "supports": {
+        "asset_tag": false,
+        "barcode_1d": true,
+        "barcode_2d": false,
+        "fields": 2,
+        "logo": false,
+        "title": true
+      }
+    }
   }
 ]
