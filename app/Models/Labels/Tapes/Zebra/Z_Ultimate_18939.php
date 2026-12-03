@@ -93,7 +93,7 @@ class Z_Ultimate_18939 extends Z_Ultimate
                 0,
                 $pa->h - static::TAG_SIZE - static::TAG_MARGIN
             ),
-
+            'barcode1D_placement' => 'content_column',
             'barcode_margin' => static::BARCODE_MARGIN,
 
             'tag_font_size' => static::TAG_SIZE,

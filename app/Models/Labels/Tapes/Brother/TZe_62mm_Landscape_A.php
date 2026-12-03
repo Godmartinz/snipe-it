@@ -166,7 +166,7 @@ class TZe_62mm_Landscape_A extends TZe_62mm_Landscape
             'field_value_font_size' => $this->getFieldSize(),
             'field_value_margin' => $this->getFieldMargin(),
 
-            'text_render_mode' => 'block',
+            'text_render_mode' => 'vertical_stack',
         ];
     }
 
