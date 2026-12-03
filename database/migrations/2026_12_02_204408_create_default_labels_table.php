@@ -13,8 +13,9 @@ return new class extends Migration {
         Schema::create('default_labels', function (Blueprint $table) {
             $table->id();
             $table->string('name');
+            $table->string('brand')->nullable();
             $table->string('type');
-            $table->text('config_snapshot');
+            $table->json('config_snapshot');
             $table->timestamps();
         });
     }

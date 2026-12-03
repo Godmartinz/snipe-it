@@ -8,7 +8,7 @@ use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Seeder;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Storage;
-
+use Illuminate\Support\Facades\Artisan;
 class DatabaseSeeder extends Seeder
 {
     use ReportsMemory;
@@ -38,6 +38,10 @@ class DatabaseSeeder extends Seeder
             if (Storage::exists($accumulatorDir)) {
                 Storage::deleteDirectory($accumulatorDir);
             }
+        }
+
+        if (Artisan::call('snipeit:sync-default-labels') !== 0) {
+            throw new \RuntimeException('snipeit::sync-default-labels failed.');
         }
 
         // Not clearing backups here on purpose. spatie/laravel-backup
