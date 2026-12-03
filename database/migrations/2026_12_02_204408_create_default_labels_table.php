@@ -15,7 +15,7 @@ return new class extends Migration {
             $table->string('name');
             $table->string('brand')->nullable();
             $table->string('type');
-            $table->json('config_snapshot');
+            $table->text('config_snapshot');
             $table->timestamps();
         });
     }

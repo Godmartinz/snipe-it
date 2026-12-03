@@ -594,6 +594,9 @@ echo "--------------------------------------------------------\e[39m\n\n";
 $migrations = shell_exec('php artisan migrate --force');
 echo $migrations."\n";
 
+$defaultLabels = shell_exec('php artisan snipeit:sync-default-labels');
+echo $defaultLabels . "\n";
+
 echo "\e[95m--------------------------------------------------------\n";
 echo "STEP 10: Checking for OAuth keys:\n";
 echo "--------------------------------------------------------\e[39m\n\n";

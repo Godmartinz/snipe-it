@@ -51,7 +51,8 @@ class SyncDefaultLabels extends Command
 
             return self::FAILURE;
         }
-        if (!collect($labels)->contains('id', 1)) {
+        if (!collect($labels)->contains(fn($label) => $label['id'] == 1 && $label['name'] === 'DefaultLabel')) {
+
             $this->error('The Default Label template (ID 1) is missing.');
 
             return self::FAILURE;
